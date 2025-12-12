@@ -1,0 +1,32 @@
+body {
+  background-image: url('ob.png.png');
+  background-size: cover;        
+  background-repeat: no-repeat;  
+  background-position: center;   
+  min-height: 100vh; 
+}
+
+.title {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    background-color: rgb(112, 194, 217);
+}
+
+.text {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    background-color: rgb(112, 194, 217);
+}
+
+
+.titlelogo {
+    position: left;
+}
+
+.form {
+text-align: center;
+background-size: center;
+      display: grid;
+    place-items: center;
+}
+
